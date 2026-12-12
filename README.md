@@ -123,4 +123,4 @@ Para evolucionar el proyecto y añadir nuevas funcionalidades, se proponen las s
 
 ---
 
-*Proyecto creado como una tienda en línea de café con tecnologías web modernas. Ideal para expansión futura con funcionalidades de e-commerce completas.*
+*Proyecto creado como una tienda en línea de café con tecnologías web modernas. Ideal para expansión futura con funcionalidades de e-commerce completa.*
