@@ -37,7 +37,7 @@ header .navigation ul li a{
     font-size: 1.1em;
     font-family: sans-serif;
     -webkit-text-stroke: 1px #05190A;
-    color: #dac8c8;
+    color: #05190A;
     text-decoration: none;
     font-weight: 800;
     margin-left: 5px;
@@ -47,7 +47,7 @@ header .navigation ul li a{
 }
 
 header .navigation ul li a:hover {
-    background-color: #05190A;
+    background-color: white;
 }
 
 header .navigation ul li a::after {
